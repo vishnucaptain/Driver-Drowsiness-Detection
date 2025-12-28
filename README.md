@@ -130,32 +130,22 @@ python src/main.py
 
 Ensure your webcam is connected before running
 
+
+
 📊 Results
-
 Successfully detects drowsiness in real time
-
 Reduces false positives compared to single-feature methods
-
 Performs reliably under varying lighting and facial movements
 
 🚀 Future Enhancements
-
 Improve performance in low-light conditions
-
 Integrate head-pose estimation
-
 Use deep learning models for improved generalization
-
 Deploy on embedded systems for in-vehicle use
 
 🧾 Learning Outcomes
-
 Practical understanding of computer vision
-
 Real-time video processing
-
 Feature extraction using facial landmarks
-
 Multi-feature fusion techniques
-
 Git & GitHub project management
