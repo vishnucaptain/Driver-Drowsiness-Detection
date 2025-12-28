@@ -1,0 +1,9 @@
+numpy
+opencv-python
+dlib
+imutils
+scipy
+scikit-learn
+tensorflow
+keras
+playsound
