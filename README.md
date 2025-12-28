@@ -118,7 +118,6 @@ driver-drowsiness-detection/
 ## ▶️ How to Run
 
 ### 1️⃣ Clone the repository
-```bash
 git clone https://github.com/yourusername/driver-drowsiness-detection.git
 cd driver-drowsiness-detection
 
